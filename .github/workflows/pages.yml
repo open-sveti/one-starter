@@ -22,18 +22,18 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     defaults:
       run:
-        working-directory: .build
+        working-directory: .one.nosync
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: lts/*
           cache: npm
-          cache-dependency-path: .build/package-lock.json
+          cache-dependency-path: .one.nosync/package-lock.json
       - run: npm ci
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .build/_site
+          path: .one.nosync/_site
       - id: deploy
         uses: actions/deploy-pages@v4

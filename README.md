@@ -43,8 +43,8 @@ Finally, a single reusable [➀ne&nbsp;Config](//buildawesome.one/config/) packa
 
 The Community maintains it all -- you only need to take care of:
 
-1. [package.json](//github.com/open-sveti/one-starter/blob/main/.build/package.json) with your site metadata;
-2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and [styles.css](//github.com/open-sveti/one-starter/blob/main/.build/_public/styles.css);
+1. [package.json](//github.com/open-sveti/one-starter/blob/main/.one.nosync/package.json) with your site metadata;
+2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.one.nosync/_includes/default.njk) layout and [styles.css](//github.com/open-sveti/one-starter/blob/main/.one.nosync/_public/styles.css);
 3. and your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
 
 <mark>That's it:</mark> no JS config, no JS helpers, no CLI scripts, no base templates, no base styles to maintain!
@@ -56,7 +56,7 @@ Such a "thin client" architecture makes **➀ne Starter** arguably the smallest 
 ## <sup style><del>Merging</del><br></sup> <ins>Getting updates</ins> <br><sub style>has never been easier</sub>
 
 ```sh
-cd .build/
+cd .one.nosync/
 npm up --save
 ```
 
@@ -66,7 +66,7 @@ npm up --save
 
 ## Content-first <br><sub style>by design</sub>
 
-By [literally] hiding inside the `.build/` subfolder, it declutters the project root for your content. Feel the difference:
+By [literally] hiding inside the `.one.nosync/` subfolder, it declutters the project root for your content. Feel the difference:
 
 <table class="borderless">
 <tr><th>
@@ -81,7 +81,7 @@ https://github.com/11ty/eleventy-base-blog
 <tr><td><!-- $ tree -L 1 -a -F --dirsfirst -I '.git' --noreport | pbcopy -->
 
 ```treeview
-├── .build/
+├── .one.nosync/
 ├── .github/
 ├── blog/
 ├── media/
@@ -135,7 +135,7 @@ https://github.com/11ty/eleventy-base-blog
 ## Local development <br><sub style>as simple as</sub>
 
 ```sh
-cd .build/
+cd .one.nosync/
 npm install    # dependencies
 npm start      # development
 npm run stage  # serve production version locally
@@ -168,7 +168,7 @@ npm run stage  # serve production version locally
 
 [![](https://api.netlify.com/api/v1/badges/346efcff-c92c-4f1c-bf3c-047049fc6a8c/deploy-status)](https://one-starter.netlify.app/)
 
-1. [![](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/open-sveti/one-starter&base=.build/)
+1. [![](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/open-sveti/one-starter&base=.one.nosync/)
 2. **Connect to GitHub** or GitLab.
 3. **Save & Deploy**.
 4. _Done!_ <!--{style="--list-marker:'✔ '"}-->
