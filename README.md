@@ -109,8 +109,8 @@ https://github.com/11ty/eleventy-base-blog
 <tr><td><!-- $ tree -L 1 -a -F --dirsfirst -I '.git' --noreport | pbcopy -->
 
 ```treeview
-├── .one.nosync/
 ├── .github/
+├── .one.nosync/
 ├── blog/
 ├── media/
 ├── LICENSE.md
