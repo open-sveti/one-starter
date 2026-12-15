@@ -26,7 +26,7 @@
     },
     "base": "https://starter.buildawesome.one/",
     "footer": "Powered by <object data='https://buildawesome.one/gh-content.svg' class='dark-auto'></object>",
-    "generator": "Build Awesome ➀ne Starter (https://starter.buildawesome.one/)",
+    "generator": "One Starter (https://starter.buildawesome.one/)",
     "language": "en",
     "logo": "<i><big>➀</big></i> Starter",
     "subtitle": "",
@@ -42,7 +42,7 @@
       "https://cdn.jsdelivr.net/npm/prismjs@1/plugins/autoloader/prism-autoloader.min.js",
       "https://cdn.jsdelivr.net/npm/prismjs@1/plugins/treeview/prism-treeview.min.js"
     ],
-    "title": "11ty / Build Awesome ➀ne Starter"
+    "title": "One Starter for Build Awesome (11ty)"
   },
   "---": "---"
 }
