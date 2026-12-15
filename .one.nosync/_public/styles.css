@@ -23,6 +23,9 @@ object {
 article p:last-child {
   margin-bottom: 0;
 }
+sup[style] code {
+  text-transform: none;
+}
 .borderless {
   th {
     padding-bottom: 0;

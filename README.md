@@ -64,16 +64,20 @@ npm up --save
 
 ---
 
-## Why `.one.nosync`?
+## <sup style>Why `.one.nosync`?</sup>
 
 - ### <i class="fa-brands fa-obsidian fa-width-auto"></i> Obsidian-friendly
   Dot-prefixed folders like `.one` are ignored by Obsidian, so you can safely open your project without performance issues.
 - ### <i class="fa-brands fa-apple fa-width-auto"></i> iCloud-friendly
-  Folders ending with `.nosync` are ignored by iCloud, so your bulky `node_modules/` folder stays safely out of the cloud.
+  Folders ending with `.nosync` are ignored by iCloud, keeping bulky folders like `node_modules/` out of the cloud.
 
 <!--{.unlist .grid}-->
 
-<hr class>
+<article style="display: flex; gap: 0.5rem"><big style="font-size: 2.25em">📱</big>
+
+So `.one.nosync` works seamlessly with _both_ Obsidian and iCloud, **including the Obsidian mobile app!**
+
+</article>
 
 <details><summary>Advanced iCloud + Git workflow</summary>
 
