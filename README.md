@@ -81,7 +81,7 @@ So `.one.nosync` works seamlessly with _both_ Obsidian and iCloud, **including t
 
 <details><summary>Advanced iCloud + Git workflow</summary>
 
-Keep the `.git` registry outside your iCloud project folder, for example:
+Keep the `.git` registry outside of your iCloud project folder, for example:
 
 ```sh
 cd ~/"Library/Mobile Documents/com~apple~CloudDocs/PROJECT/"
