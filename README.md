@@ -41,13 +41,18 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 </footer>
 </article>
 
-The Community maintains it all -- you only need to take care of:
+No 11ty config, no 11ty helpers, no CLI scripts, no base templates, no base styles to maintain! 🎉
 
-1. [package.json](//github.com/open-sveti/one-starter/blob/main/.one.nosync/package.json) with your site metadata;
-2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.one.nosync/_includes/default.njk) layout and [styles.css](//github.com/open-sveti/one-starter/blob/main/.one.nosync/_public/styles.css);
-3. your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
+---
 
-<mark>That's it!</mark> No JS config, no JS helpers, no CLI scripts, no base templates, no base styles to maintain!
+## All you need <br><sub style>to take care of</sub>
+
+1. [package.json](//github.com/open-sveti/one-starter/blob/main/.one.nosync/package.json) with your site metadata
+2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.one.nosync/_includes/default.njk) layout
+3. your [styles.css](//github.com/open-sveti/one-starter/blob/main/.one.nosync/_public/styles.css)
+4. your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code)
+
+<mark>That's it!</mark>
 
 Such a "thin client" architecture makes **➀ne Starter** arguably the smallest and easiest to maintain templates for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
 
@@ -60,7 +65,7 @@ cd .one.nosync/
 npm up --save
 ```
 
-➀ne Config package automatically tracks ➀ne Plugin, ➀ne CLI, Blades CSS, and a dozen other packages.
+**➀ne Config** package automatically tracks ➀ne Plugin, ➀ne CLI, Blades CSS, and a dozen other packages.
 
 ---
 
