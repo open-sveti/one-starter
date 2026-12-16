@@ -14,7 +14,7 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 
 ---
 
-## Thin client <br><sub style>architecture</sub>
+## <sup style>"Thin client"<br></sup> Architecture
 
 <article class="breakout-item-max" style="font-size: larger; border-top: none; background: none">
 <article>
