@@ -6,7 +6,7 @@ eleventyNavigation: { key: Home, order: 1 }
 <h1>➀ Starter</h1>
 
 <big>One of the [smallest](//buildawesome.one/starters/) and easiest to maintain starters for Build Awesome (11ty)
--- perfect for blogs, docs, landing pages, or anything content-driven.</big>
+— perfect for blogs, docs, landing pages, or anything content-driven.</big>
 
 Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.dev/).
 
@@ -19,24 +19,24 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 <article class="breakout-item-max" style="font-size: larger; border-top: none; background: none">
 <article>
 
-<i class="fa-solid fa-microchip"></i> At its core, **➀ne Starter** is powered by the [Build&nbsp;Awesome&nbsp;(11ty)](//build.awesome.me/) static site generator.
+<i class="fa-solid fa-microchip"></i> **Core:** [Build Awesome (11ty)](//build.awesome.me/) static site generator.
 
 </article>
 <div class="grid">
 <article>
 
-<i class="fa-solid fa-puzzle-piece"></i> JS helpers are distributed via the separate, unopinionated [➀ne&nbsp;Plugin](//buildawesome.one/plugin/), so they are independent from the Starter.
+<i class="fa-solid fa-puzzle-piece"></i> **Pluggable helpers:** distributed via the separate, unopinionated [➀ne Plugin](//buildawesome.one/plugin/), keeping custom code out of the Starter.
 
 </article><article>
 
-<i class="fa-solid fa-palette"></i> Base templates and CSS styles are provided by the separate, minimalist [Blades&nbsp;CSS](//blades.dev/) framework.
+<i class="fa-solid fa-palette"></i> **Minimal CSS:** built on the modern [Blades CSS](//blades.dev/) framework, providing base semantic styles and templates.
 
 </article>
 </div>
 <footer style="display: flex; gap: 1rem">
 <big style="font-size: 2em">📦</big>
 
-Finally, a single reusable [➀ne&nbsp;Config](//buildawesome.one/config/) package bundles everything above with a [dozen](//github.com/open-sveti/one/blob/main/config/package.json) other essential packages.
+**All-in:** shipped in the single, reusable [➀ne Config](//buildawesome.one/config/) package, which bundles everything above plus a [dozen](//github.com/open-sveti/one/blob/main/config/package.json) other essential packages.
 
 </footer>
 </article>
