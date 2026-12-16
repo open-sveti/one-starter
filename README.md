@@ -6,9 +6,10 @@ eleventyNavigation: { key: Home, order: 1 }
 <h1>➀ Starter</h1>
 
 <big>One of the [smallest](//buildawesome.one/starters/) and easiest to maintain starters for Build Awesome (11ty)
-— perfect for blogs, docs, landing pages, or anything content-driven.</big>
+— perfect for blogs, docs, landing pages, digital gardens, or anything content-driven.</big>
 
 Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.dev/).
+Compatible with <i class="fa-brands fa-obsidian fa-width-auto"></i> Obsidian.
 
 ![](https://trendshift.io/api/badge/trendshift/repositories/78215/daily?language=Nunjucks)
 
