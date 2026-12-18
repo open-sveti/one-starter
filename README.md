@@ -158,6 +158,8 @@ https://github.com/11ty/eleventy-base-blog
 - [CMS](//starter.buildawesome.one/admin/)
 - [Feed](//starter.buildawesome.one/feed.xml)
 - [Sitemap](//starter.buildawesome.one/sitemap.xml)
+- Obsidian support
+  - [Folder notes](https://community.obsidian.md/plugins/folder-notes)
 
 <!--{.columns}-->
 
