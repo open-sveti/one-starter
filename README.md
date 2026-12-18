@@ -118,7 +118,6 @@ https://github.com/11ty/eleventy-base-blog
 ├── .github/
 ├── .one.nosync/
 ├── blog/
-├── media/
 ├── LICENSE.md
 └── README.md
 ```
