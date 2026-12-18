@@ -7,30 +7,27 @@ backend:
   repo: YOUR_USER/REPO #TODO: replace with your own!
   branch: main
 
-media_folder: /media
-public_folder: /media
+media_folder: /_public
+public_folder: /
 output:
   omit_empty_optional_fields: true
 
 collections:
-  - label: Page(s)
-    name: pages
+  - name: content
     folder: /
+    nested:
+      depth: 5
+      subfolders: true
+    meta: { path: { index_file: index } }
+    media_folder: ""
+    public_folder: ""
     fields:
-      - &body { label: Body, name: body, widget: richtext }
-      - label: Custom permalink (default = Slug)
+      - { label: Title, name: title, widget: string, required: false }
+      - { label: Body, name: body, widget: richtext }
+      - { label: Date, name: date, widget: datetime, type: date, required: false }
+      - label: Permalink override (default = Slug)
         name: permalink
         widget: string
         required: false
         hint: |-
-          Trailing slash required!  
-          ✅ `/`  
-          ✅ `about/`  
-          ❌ `about`
-  - label: Post(s)
-    name: posts
-    folder: /blog
-    fields:
-      - { label: Title, name: title, widget: string, required: false }
-      - { label: Date, name: date, widget: datetime, type: date }
-      - *body
+          Trailing slash required! `/ ✅` | `about/ ✅` | `about ❌`
